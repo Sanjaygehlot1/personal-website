@@ -2,9 +2,22 @@ export const resumeData = {
   experience: [
     {
       id: 1,
+      title: "Software Engineer Intern",
+      company: "Interface Design Associates Private Limited",
+      date: "June 2026 – Present",
+      desc: [
+        "Designed and implemented an event-driven observability framework using Python, dataclasses, structured JSON logging, and Publisher-Subscriber architecture, enabling real-time telemetry collection and system-wide event monitoring.",
+        "Engineered telemetry instrumentation for a large-scale Python-based G-code processing engine, integrating time.perf_counter profiling, execution tracing, and automated error diagnostics to improve debugging and operational visibility.",
+        "Developed scalable asynchronous event-processing pipelines and a centralized EventBus, decoupling logging from business logic and improving application responsiveness, maintainability, and fault isolation.",
+        "Built automated instrumentation hooks using PyQt/PySide and FreeCAD APIs, capturing user interactions, geometry changes, and application events to provide comprehensive runtime observability.",
+        "Created an interactive telemetry dashboard with PyQt/PySide, JSON visualization, severity-based filtering, and runtime diagnostics, accelerating troubleshooting and root-cause analysis for complex workflows."
+      ]
+    },
+    {
+      id: 2,
       title: "AWS DevOps Intern",
       company: "Healync Technologies Private Limited",
-      date: "January 2026 – Present",
+      date: "January 2026 – April 2026",
       desc: [
         "Engineered end-to-end CI/CD pipelines using GitHub Actions, orchestrating automated build, test, blue-green deployments, health checks, and rollback strategies across AWS environments.",
         "Deployed and managed backend services on AWS Elastic Beanstalk, integrating S3 versioning, EBS storage, RDS snapshot automation, and CloudFront distribution for scalable and resilient releases.",
@@ -15,7 +28,7 @@ export const resumeData = {
       ]
     },
     {
-      id: 2,
+      id: 3,
       title: "CSI Member",
       company: "Computer Society of India, Atharva College of Engineering",
       date: "January 2025 – March 2025",
@@ -41,14 +54,16 @@ export const resumeData = {
     }
   ],
   skills: [
-    { name:"languages", stack: ["Python", "JavaScript", "Java", "Bash", "YAML", "HCL (Terraform)"] },
-    { name: "cloud" ,stack: ["AWS (EC2, S3, RDS, Lambda, CloudWatch, IAM)", "Terraform", "Docker", "Kubernetes", "GitHub Actions", "Jenkins"] },
-    { name: "devSecOps" ,stack: ["Trivy", "SonarQube", "OWASP ZAP", "HashiCorp Vault", "AWS Security Hub"] },
-    { name: "web" ,stack: ["React", "Node.js", "Express", "MongoDB", "NextJs", "PostgreSQL", "REST APIs"] },
-    { name: "tools" ,stack: ["Git", "GitHub", "VS Code", "Postman", "Linux", "Nginx", "Apache"] }
+    { name: "Languages", stack: ["Python", "JavaScript", "TypeScript", "Java", "Bash", "SQL", "YAML", "HCL"] },
+    { name: "Cloud", stack: ["AWS", "Terraform", "Docker", "Kubernetes", "GitHub Actions", "Jenkins", "CloudWatch", "IAM", "S3"] },
+    { name: "DevSecOps", stack: ["Trivy", "SonarQube", "OWASP ZAP", "Vault", "AWS Security Hub"] },
+    { name: "Web", stack: ["React", "Node.js", "Express", "MongoDB", "PostgreSQL", "REST APIs", "Next.js", "Tailwind CSS"] },
+    { name: "Tools", stack: ["Git", "GitHub", "Linux", "VS Code", "Postman", "Nginx", "Docker Compose", "WSL", "FreeCAD"] },
+    { name: "Observability", stack: ["Observability", "Telemetry", "Structured Logging", "Prometheus", "Grafana"] },
+    { name: "Software Engineering", stack: ["Event-Driven Architecture", "Object-Oriented Programming", "Design Patterns", "System Design", "Debugging"] }
   ],
   achievements: [
     "Data Structures & Algorithms Enthusiast: Active problem solver on LeetCode, GeeksForGeeks, and InterviewBit",
-    "Cloud Certifications: AWS Certified Associate Cloud Architect (in progress)"
+    "Cloud Certifications: AWS Certified Associate Cloud Architect (in progress), Oracle Cloud Certified Associate"
   ]
 };

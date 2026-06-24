@@ -16,7 +16,7 @@ export const personalInfo: PersonalInfo = {
   location: 'Mumbai, IND',
   avatar: 'https://res.cloudinary.com/dh9bwsdjp/image/upload/v1771946050/mypic_yc81zl.jpg',
   cvUrl: 'https://drive.google.com/file/d/1KBKKv0jYCGCxZ0q9h416DRk_bIyPVQmN/view?usp=drivesdk',
-  status: 'AWS Intern',
+  status: 'Software Engineer Intern',
   bio: 'Passionate Full Stack Developer with expertise in DevOps and Cloud Engineering. Specialized in building scalable applications and automating infrastructure.',
   socialLinks: [
     { icon: 'instagram', url: 'https://www.instagram.com/sanjay_.095', label: 'Instagram' },
