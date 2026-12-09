@@ -15,7 +15,7 @@ export const personalInfo: PersonalInfo = {
   email: 'sanjaygehlot1695@gmail.com',
   location: 'Mumbai, IND',
   avatar: 'https://res.cloudinary.com/dh9bwsdjp/image/upload/c_thumb,g_face,w_400,h_400,z_0.6/v1782300031/WhatsApp_Image_2026-05-27_at_11_24_23_AM11-Picsart-BackgroundChanger_k1bifw.png',
-  cvUrl: 'https://drive.google.com/file/d/1Sabkdfo2z8RasMJWUSw-Fo4r81L_eKkH/view?usp=sharing',
+  cvUrl: 'https://drive.google.com/file/d/1EfN2PG1G2FF9gbR2di454tqjTG4_1X-1/view?usp=sharing',
   status: 'Software Engineer Intern',
   bio: 'Passionate Full Stack Developer with expertise in DevOps and Cloud Engineering. Specialized in building scalable applications and automating infrastructure.',
   socialLinks: [
